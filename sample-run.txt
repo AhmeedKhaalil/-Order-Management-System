@@ -1,0 +1,399 @@
+ShopEase - Sample Run
+=====================
+
+The following session demonstrates the required scenarios using the current
+ShopEase console application.
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 2
+Enter customer name: Ali
+Order created successfully!
+Order ID: ORD-1001
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 3
+Enter Order ID: ORD-1001
+Enter Product ID: P1
+Enter quantity: 1
+Product added successfully!
+Quantity: 1
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 6
+Enter Order ID: ORD-1001
+1. Cash on Delivery
+2. Card
+3. Wallet
+Choose payment method: 1
+Payment successful!
+Payment Method: Cash on Delivery
+Payment Fee: 25.00 EGP
+Amount Paid: 375.00 EGP
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 2
+Enter customer name: Sara
+Order created successfully!
+Order ID: ORD-1002
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 3
+Enter Order ID: ORD-1002
+Enter Product ID: P1
+Enter quantity: 1
+Product added successfully!
+Quantity: 1
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 6
+Enter Order ID: ORD-1002
+1. Cash on Delivery
+2. Card
+3. Wallet
+Choose payment method: 2
+Enter card number: 1234567812345678
+Enter card holder name: Sara Ali
+Enter available limit: 1000
+Payment successful!
+Payment Method: Card ending 5678
+Payment Fee: 7.00 EGP
+Amount Paid: 357.00 EGP
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 2
+Enter customer name: Omar
+Order created successfully!
+Order ID: ORD-1003
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 3
+Enter Order ID: ORD-1003
+Enter Product ID: P1
+Enter quantity: 1
+Product added successfully!
+Quantity: 1
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 6
+Enter Order ID: ORD-1003
+1. Cash on Delivery
+2. Card
+3. Wallet
+Choose payment method: 3
+Enter phone number: 01012345678
+Enter wallet balance: 1000
+Payment successful!
+Payment Method: Wallet01012345678
+Payment Fee: 0.00 EGP
+Amount Paid: 350.00 EGP
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 2
+Enter customer name: Mona
+Order created successfully!
+Order ID: ORD-1004
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 3
+Enter Order ID: ORD-1004
+Enter Product ID: P1
+Enter quantity: 1
+Product added successfully!
+Quantity: 1
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 6
+Enter Order ID: ORD-1004
+1. Cash on Delivery
+2. Card
+3. Wallet
+Choose payment method: 3
+Enter phone number: 01098765432
+Enter wallet balance: 100
+Payment failed!
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 2
+Enter customer name: Hany
+Order created successfully!
+Order ID: ORD-1005
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 3
+Enter Order ID: ORD-1005
+Enter Product ID: P1
+Enter quantity: 1
+Product added successfully!
+Quantity: 1
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 6
+Enter Order ID: ORD-1005
+1. Cash on Delivery
+2. Card
+3. Wallet
+Choose payment method: 1
+Payment successful!
+Payment Method: Cash on Delivery
+Payment Fee: 25.00 EGP
+Amount Paid: 375.00 EGP
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 9
+Enter Order ID: ORD-1005
+Order canceled successfully!
+Refund Amount: 350.00 EGP
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 99
+Error: Invalid option. Please choose a number from the menu.
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: abc
+Error: Please enter a valid number.
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 2
+Enter customer name: Test
+Order created successfully!
+Order ID: ORD-1006
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 7
+Enter Order ID: ORD-1006
+Error: Cannot move order ORD-1006 from PENDING to SHIPPED
+
+========== ShopEase ==========
+1. View products
+2. Create new order
+3. Add product to order
+4. Remove product from order
+5. View order details
+6. Pay for order
+7. Ship order
+8. Mark order as delivered
+9. Cancel order
+10. View all orders
+0. Exit
+Choose an option: 0
+Thank you for using ShopEase!
